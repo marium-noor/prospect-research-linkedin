@@ -1,0 +1,6 @@
+# Your leads, results and run history are private. Never commit them.
+.research-leads/
+output/
+leads/*
+!leads/template.csv
+.claude/settings.local.json

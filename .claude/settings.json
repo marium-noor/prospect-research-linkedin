@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node scripts/leads.mjs *)",
+      "Bash(node scripts/enrich.mjs *)",
+      "Bash(node scripts/doctor.mjs)",
+      "PowerShell(node scripts/leads.mjs *)",
+      "PowerShell(node scripts/enrich.mjs *)",
+      "PowerShell(node scripts/doctor.mjs)",
+      "Edit(/.research-leads/note.json)",
+      "Edit(/.research-leads/enrich.json)"
+    ]
+  }
+}
